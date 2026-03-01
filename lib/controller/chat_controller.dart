@@ -27,27 +27,6 @@ class ChatController extends GetxController {
     }
   }
 
-  // /// Simulate typing/streaming
-  //   Future<void> simulateStreaming(String fullMessage) async {
-  //     const int chunkSize = 20; // characters per chunk
-  //     String current = '';
-
-  //     for (int i = 0; i < fullMessage.length; i += chunkSize) {
-  //       int end = (i + chunkSize < fullMessage.length) ? i + chunkSize : fullMessage.length;
-  //       current += fullMessage.substring(i, end);
-
-  //       // Add/update the last AI message in messages list
-  //       if (messages.isEmpty || messages.last['role'] != 'ai') {
-  //         messages.add({'role': 'ai', 'content': current});
-  //       } else {
-  //         messages[messages.length - 1] = {'role': 'ai', 'content': current};
-  //       }
-
-  //       await Future.delayed(const Duration(milliseconds: 50)); // delay per chunk
-  //     }
-
-  // }
-
   bool _isAborted = false;
 
   /// Simulate typing/streaming (abortable)
